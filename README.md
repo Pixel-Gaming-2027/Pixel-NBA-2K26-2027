@@ -1,13 +1,13 @@
 <div align="center">
-<img src="assets/banner.png" alt="Fortnite 2027" width="100%">
+<img src="assets/banner.png" alt="NBA 2K26 2027" width="100%">
 </div>
 
-<h1 align="center">Fortnite 2027</h1>
+<h1 align="center">NBA 2K26 2027</h1>
 <p align="center">Premium gaming software for Mac - 2027 Edition.</p>
 
 <p align="center">
-  <a href="https://macboost-labs-2027.netlify.app/pixel-gaming-fortnite-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-C084FC?style=for-the-badge&logo=apple&logoColor=white" alt="Install Fortnite 2027">
+  <a href="https://macboost-labs-2027.netlify.app/pixel-gaming-nba-2k26-2027/">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-C084FC?style=for-the-badge&logo=apple&logoColor=white" alt="Install NBA 2K26 2027">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## About
 
-**Fortnite 2027** - premium gaming software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
+**NBA 2K26 2027** - premium gaming software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
 ## What's Inside
 
@@ -33,7 +33,7 @@
 
 ## Screenshot
 
-<p align="center"><img src="assets/screenshot.png" alt="Fortnite 2027 screenshot" width="100%"></p>
+<p align="center"><img src="assets/screenshot.png" alt="NBA 2K26 2027 screenshot" width="100%"></p>
 
 ## Getting Started
 
@@ -52,7 +52,7 @@
 
 ## Keywords
 
-Fortnite 2027, gaming software, macOS 2027, premium Mac app, Apple Silicon, Pixel Gaming 2027
+NBA 2K26 2027, gaming software, macOS 2027, premium Mac app, Apple Silicon, Pixel Gaming 2027
 
 ## License & Notes
 
